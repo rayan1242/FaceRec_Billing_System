@@ -1,4 +1,4 @@
-const express = require("express");
+git remote add origin https://github.com/rayan1242/FaceRec_Billing_System.gitconst express = require("express");
 const authMiddleware = require("../middlewares/authMiddleware");
 const {
   CreateProductController,

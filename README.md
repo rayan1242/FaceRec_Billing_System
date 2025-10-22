@@ -157,14 +157,3 @@ On Windows `cmd` you can use `set` as shown; on PowerShell use `$env:VAR = 'valu
 - `authMiddleware` is used on protected endpoints — ensure the client sends the JWT in Authorization header as `Bearer <token>`.
 
 ---
-
-## Small follow-ups I suggest (I can add these)
-
-- Add `billing-system/.env.example` and `pythonServer/.env.example` to document required vars.
-- Add a `Dockerfile` for the Node app and one for the Python service (optional: docker-compose) to simplify local dev.
-- Add basic API examples (curl/postman collection) and a tiny `CONTRIBUTING.md`.
-- Add unit tests for a few controllers and a `lint` script.
-
----
-
-If you want, I can commit this README now (I will overwrite `README.md`) and then add `.env.example` and a `Dockerfile` draft. Which should I do next?
